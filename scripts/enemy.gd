@@ -5,7 +5,7 @@ var gem_scene = preload("res://scenes/experiencegem.tscn")
 
 @export var base_speed := 35  
 @export var base_hp := 10     
-@export var base_damage := 2  
+@export var base_damage := 3  
 
 
 @export var variante_actual := ""  

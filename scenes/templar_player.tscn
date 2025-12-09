@@ -158,7 +158,6 @@ height = 18.0
 collision_layer = 2
 script = ExtResource("1_yxeu6")
 magic_slash_scene = ExtResource("2_yxeu6")
-max_hp = 130
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 position = Vector2(1, 0)
